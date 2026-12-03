@@ -14,4 +14,4 @@ A multiplier-free, 16-bit fixed-point (**Q2.14**) CORDIC RTL module implemented 
 ![Absolute Error Analysis](Error_Plots.jpeg)
 
 ### ModelSim Cycle-Accurate Timing Waveform
-![ModelSim Waveform](Wave2.jpg)
+![ModelSim Waveform](Wave2.png)
